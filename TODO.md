@@ -1,0 +1,3 @@
+- [x] Update data_generator.py to make BusinessEngine compatible with app.py: add states to INDIA_OUTLETS, add _initialize_budgets, add generate_initial_data method, modify __init__ to generate initial data, modify update to enrich data with necessary columns.
+- [x] Update app.py to use BusinessEngine instead of CorporateDataEngine, add live update logic with checkbox and periodic rerun.
+- [x] Test the live updates by running the app and verifying amounts reflect live changes and graphs move dynamically.
